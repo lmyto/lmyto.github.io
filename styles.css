@@ -37,10 +37,9 @@ h1 { margin: 0; font-family: Georgia, "Noto Serif SC", serif; font-size: clamp(4
 .note span { display: block; color: #b27820; font: 700 11px Georgia,serif; }
 .note-one { top: 15%; left: 9%; }.note-two { top: 16%; right: 6%; transform: rotate(2deg); }.note-three { right: 19%; bottom: 12%; transform: rotate(-1deg); }
 .project-section { padding: 110px clamp(24px, 8vw, 130px); background: #e8ede8; }
-.section-heading { display: grid; grid-template-columns: .7fr 1.15fr 1fr; gap: 40px; align-items: end; margin-bottom: 55px; }
+.section-heading { display: grid; grid-template-columns: .7fr 2.15fr; gap: 40px; align-items: end; margin-bottom: 55px; }
 .section-heading .eyebrow { align-self: start; }
 h2 { margin: 0; font-family: Georgia, "Noto Serif SC", serif; font-size: clamp(34px, 4vw, 56px); font-weight: 500; line-height: 1.25; }
-.section-heading > p:last-child { margin: 0; color: #586562; font-size: 15px; }
 .project-card { overflow: hidden; border: 1px solid rgba(23,38,36,.14); background: var(--card); box-shadow: 0 26px 60px rgba(35,58,50,.08); }
 .project-card.featured { display: grid; grid-template-columns: 1.05fr .95fr; min-height: 600px; }
 .project-copy { padding: clamp(30px, 4.5vw, 68px); }
@@ -51,27 +50,19 @@ h3 { margin: 0 0 22px; font-family: Georgia, "Noto Serif SC", serif; font-size: 
 .project-copy ul { margin: 28px 0; padding-left: 1.2em; color: #344440; font-size: 14px; }
 .project-copy li + li { margin-top: 8px; }
 .text-link { color: var(--green); font-size: 14px; font-weight: 800; text-underline-offset: 5px; }
-.project-visual { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 390px; overflow: hidden; }
-.project-visual > p { position: absolute; bottom: 22px; color: rgba(255,255,255,.72); font-size: 10px; font-weight: 800; letter-spacing: .16em; }
+.project-visual { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 390px; overflow: hidden; padding: 28px 28px 54px; }
+.project-visual > p { position: absolute; z-index: 2; bottom: 18px; margin: 0; padding: 5px 10px; border-radius: 999px; color: rgba(255,255,255,.9); background: rgba(20,38,36,.64); font-size: 10px; font-weight: 800; letter-spacing: .16em; }
+.real-project-image { display: block; width: auto; max-width: 76%; height: auto; max-height: 520px; border-radius: 16px; object-fit: contain; box-shadow: 0 18px 36px rgba(0,0,0,.2); }
+.compact .real-project-image { max-height: 320px; }
 .personality-visual { background: #1f5049; }
-.radar { position: relative; width: 340px; max-width: 68%; aspect-ratio: 1; border-radius: 50%; border: 1px solid rgba(255,255,255,.28); }
-.radar-ring { position: absolute; inset: 17%; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; }.ring-two { inset: 34%; }
-.radar-axis { position: absolute; left: 50%; top: 0; width: 1px; height: 100%; background: rgba(255,255,255,.18); }.axis-two { transform: rotate(60deg); }.axis-three { transform: rotate(120deg); }
-.radar-shape { position: absolute; inset: 17% 21% 23% 16%; background: rgba(240,167,51,.62); clip-path: polygon(50% 0,87% 18%,100% 56%,69% 100%,22% 86%,0 43%,23% 12%); filter: drop-shadow(0 0 18px rgba(240,167,51,.35)); }
-.project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 28px; }
-.project-card.compact { display: flex; flex-direction: column; }
+.game-visual { background: #332c43; }
+.focus-visual { background: #b8c7e8; }
+.project-grid { display: grid; grid-template-columns: 1fr; gap: 28px; margin-top: 28px; }
+.project-card.compact { display: grid; grid-template-columns: 1.05fr .95fr; min-height: 580px; }
 .compact .project-copy { flex: 1; }
 .compact h3 { font-size: 34px; }
-.game-visual { background: #332c43; }
-.card-stack { display: flex; gap: 14px; transform: rotate(-3deg); }
-.card-stack i { display: grid; place-items: center; width: 82px; height: 120px; border: 2px solid #f4e9d6; border-radius: 7px; color: #d54c58; background: #f8f0df; box-shadow: 8px 10px 0 rgba(0,0,0,.16); font: 700 32px Georgia,serif; }
-.card-stack i:nth-child(2) { transform: translateY(-12px); color:#332c43; }.card-stack i:nth-child(3) { transform: translateY(8px); color:#332c43; }.card-stack i:nth-child(4) { color:#332c43; }
-.focus-visual { background: #b8c7e8; }
-.phone { width: 190px; height: 340px; padding: 12px; border: 8px solid #1c2732; border-radius: 30px; background: #fafafa; box-shadow: 18px 25px 0 rgba(32,47,72,.14); }
-.phone-top { width: 62px; height: 8px; margin: 0 auto 14px; border-radius: 99px; background: #1c2732; }
-.blocked { display: flex; height: 245px; flex-direction: column; justify-content: center; align-items: center; border-radius: 10px; color: white; background: #263849; text-align: center; }
-.blocked span { font-size: 15px; font-weight: 800; }.blocked small { margin-top: 8px; color: #b8c7d4; }
-.phone-nav { display: flex; justify-content: space-around; margin-top: 17px; }.phone-nav i { width: 12px; height: 12px; border-radius: 50%; background: #bec4c8; }
+.compact .project-visual { min-height: 580px; }
+.compact .real-project-image { max-height: 500px; }
 .about { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; padding: 120px clamp(24px, 8vw, 130px); }
 .about-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
 .about-grid div { padding-top: 20px; border-top: 2px solid var(--accent); }
@@ -84,7 +75,9 @@ footer { display: flex; justify-content: space-between; padding: 28px clamp(24px
   .hero-board { max-width: 620px; width: 100%; justify-self: center; }
   .section-heading { grid-template-columns: 1fr; gap: 14px; }
   .project-card.featured { grid-template-columns: 1fr; }
-  .project-grid { grid-template-columns: 1fr; }
+  .project-card.compact { grid-template-columns: 1fr; min-height: 0; }
+  .compact .project-visual { min-height: 460px; }
+  .compact .real-project-image { max-height: 390px; }
   .about { grid-template-columns: 1fr; gap: 45px; }
 }
 
@@ -98,8 +91,10 @@ footer { display: flex; justify-content: space-between; padding: 28px clamp(24px
   .note-one { left:5%; }.note-two { top:26%; }.note-three { right:8%; }
   .project-section { padding: 80px 20px; }
   .project-copy { padding: 30px 24px 38px; }
-  .project-visual { min-height: 320px; }
-  .card-stack i { width: 58px; height: 92px; }
+  .project-visual { min-height: 320px; padding: 22px 18px 50px; }
+  .real-project-image { max-width: 78%; max-height: 430px; border-radius: 13px; }
+  .compact .project-visual { min-height: 360px; }
+  .compact .real-project-image { max-height: 300px; }
   .about { padding: 80px 20px; }
   .about-grid { grid-template-columns: 1fr; }
   footer { flex-direction: column; gap: 8px; padding: 24px 20px; }
